@@ -1,0 +1,8 @@
+{
+  "appId": "com.ayadati.clinic",
+  "appName": "عيادتي",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
